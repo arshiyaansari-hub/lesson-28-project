@@ -1,0 +1,27 @@
+<html>
+
+<head>
+    <title>Error Handling</title>
+</head>
+
+<body>
+
+    <h2>Try-Catch Error Handling</h2>
+    <div id="output"></div>
+
+    <script>
+        function addAlert(message) {
+            document.getElementById("output").innerHTML =
+                `<div style="color: red; font-weight: bold;">Error: ${message}</div>`;
+        }
+
+        try {
+            undefinedFunction();
+        } catch (error) {
+            addAlert(error.message);
+        }
+    </script>
+
+</body>
+
+</html>
